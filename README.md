@@ -1,6 +1,6 @@
 # Blackjack: Command-Line Card Game
 
-#### Video Demo: <URL HERE>
+#### Video Demo: https://youtu.be/P6zG4179h0o
 
 #### Description:
 
